@@ -116,12 +116,18 @@ docker-compose up -d
 
 * Visit **pgAdmin** at: `http://localhost:5050`
   Login: `admin@example.com` / `admin123`
-* Connect to server:
+* Connect to server from `pgadmin_container`:
 
   * Host: `postgres`
   * Port: `5432`
   * User: `bloguser`
-  * Pass: `blogpass`g
+  * Pass: `blogpass`
+* Connect to the server outside docker container:
+
+  * * Host: `localhost`
+  * Port: `5431`
+  * User: `bloguser`
+  * Pass: `blogpass`
 
 You’ll see:
 
